@@ -87,7 +87,7 @@
 
 <script>
 // [nominativo, genitivo, genere, significato]
-// m = maschile, f = femminile, mf = maschile e femminile
+// m = maschile, f = femminile, mf = maschile e femminile, n = neutro
 var PAROLE = [
   ["vox", "vocis", "f", "voce"],
   ["rex", "regis", "m", "re"],
@@ -122,10 +122,27 @@ var PAROLE = [
   ["laus", "laudis", "f", "lode"],
   ["sol", "solis", "m", "sole"],
   ["natio", "nationis", "f", "popolo"],
-  ["dux", "ducis", "mf", "comandante"]
+  ["dux", "ducis", "mf", "comandante"],
+  ["ovis", "ovis", "f", "pecora"],
+  ["mare", "maris", "n", "mare"],
+  ["calcar", "calcaris", "n", "sperone"],
+  ["caedes", "caedis", "f", "strage"],
+  ["navis", "navis", "f", "nave"],
+  ["nubes", "nubis", "f", "nube"],
+  ["animal", "animalis", "n", "animale"],
+  ["hostis", "hostis", "mf", "nemico"],
+  ["finis", "finis", "m", "fine"],
+  ["clades", "cladis", "f", "disfatta"],
+  ["testis", "testis", "mf", "testimone"],
+  ["rete", "retis", "n", "rete"],
+  ["exemplar", "exemplaris", "n", "esemplare"],
+  ["ignis", "ignis", "m", "fuoco"],
+  ["tribunal", "tribunalis", "n", "tribunale"],
+  ["amnis", "amnis", "m", "fiume"],
+  ["vulpes", "vulpis", "f", "volpe"]
 ];
 
-var GENERI = { m: "MASCHILE", f: "FEMMINILE", mf: "MASCHILE E FEMMINILE" };
+var GENERI = { m: "MASCHILE", f: "FEMMINILE", mf: "MASCHILE E FEMMINILE", n: "NEUTRO" };
 
 // Solo per la voce: come si pronuncia ogni parola in latino ecclesiastico,
 // scritta in modo che la voce italiana del dispositivo la legga bene
@@ -165,7 +182,24 @@ var LETTURA = {
   laus: ["laúss", "lau-dis"],
   sol: ["sol", "so-lis"],
   natio: ["nazio", "nazionis"],
-  dux: ["dux", "ducis"]
+  dux: ["dux", "ducis"],
+  ovis: ["o-vis", "o-vis"],
+  mare: ["mare", "máris"],
+  calcar: ["calcar", "calcaris"],
+  caedes: ["cédes", "cédis"],
+  navis: ["návis", "návis"],
+  nubes: ["núbes", "núbis"],
+  animal: ["ánimal", "animalis"],
+  hostis: ["ostiss", "ostiss"],
+  finis: ["finis", "finis"],
+  clades: ["cla-des", "cla-dis"],
+  testis: ["testis", "testis"],
+  rete: ["rete", "retis"],
+  exemplar: ["exémplar", "exemplaris"],
+  ignis: ["ignnis", "ignnis"],
+  tribunal: ["tribúnal", "tribunalis"],
+  amnis: ["amnis", "amnis"],
+  vulpes: ["vul-pes", "vul-pis"]
 };
 var indice = {};
 PAROLE.forEach(function (p) { indice[p[0]] = p; });
